@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "Wanderly",
+    "slug": "wanderly",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "wanderly",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#12574F"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.wanderly.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Wanderly uses your location to show how far each destination is from you.",
+        "NSCameraUsageDescription": "Wanderly uses the camera to capture photos for your trips.",
+        "NSPhotoLibraryUsageDescription": "Wanderly needs access to your photos so you can attach trip memories."
+      }
+    },
+    "android": {
+      "package": "com.wanderly.app",
+      "edgeToEdgeEnabled": true,
+      "adaptiveIcon": {
+        "backgroundColor": "#12574F",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "CAMERA",
+        "READ_MEDIA_IMAGES"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenUsePermission": "Wanderly uses your location to show how far each destination is from you.",
+          "locationWhenInUsePermission": "Wanderly uses your location to show how far each destination is from you."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Wanderly needs access to your photos so you can attach trip memories.",
+          "cameraPermission": "Wanderly uses the camera to capture photos for your trips."
+        }
+      ]
+    ]
+  }
+}
