@@ -96,8 +96,6 @@ wanderly/
 │   ├── icon.png               # App icon
 │   └── splash-icon.png
 ├── screenshots/               # Screens used in this README and the report
-├── docs/
-│   └── DEMO-SCRIPT.md         # Suggested five-minute demonstration flow
 └── src/
     ├── components/            # Reusable presentation components
     │   ├── AppText.js         # Type scale
